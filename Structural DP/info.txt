@@ -1,0 +1,19 @@
+Structural design patterns are concerned with how classes and objects are composed to form larger structures. 
+They help ensure that different parts of a system can work together smoothly while keeping the design flexible and efficient. 
+Instead of focusing on object creation, structural patterns deal with organizing relationships between components, 
+often by simplifying complex subsystems or making incompatible interfaces compatible.
+ Common examples include the Adapter, which allows two mismatched interfaces to collaborate;
+  the Bridge, which separates abstraction from implementation so both can evolve independently;
+   the Composite, which treats individual objects and groups of objects uniformly, like files and folders in a system;
+    the Decorator, which adds new behavior to objects dynamically without altering their core structure; 
+    the Facade, which provides a simplified interface to a complex subsystem; t
+    he Flyweight, which reduces memory usage by sharing common state among many objects;
+     and the Proxy, which controls access to another object, often adding security or lazy initialization. 
+     Together, these patterns make software architectures more scalable, maintainable, 
+     and adaptable by managing complexity through composition rather than inheritance.
+
+
+     1. Adapter
+     2.Decorator
+     3.Facade
+     4.Proxy

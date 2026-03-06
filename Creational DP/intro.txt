@@ -1,0 +1,6 @@
+There are several key creational design patterns:
+- Factory Method: Defines an interface for creating objects but lets subclasses decide which class to instantiate. This is useful when you want to delegate the responsibility of object creation to child classes.
+- Abstract Factory: Provides an interface to create families of related objects without specifying their concrete classes. It’s often used when you need to ensure consistency among products in a family.
+- Builder: Separates the construction of a complex object from its representation, allowing the same construction process to create different representations. This is ideal for building objects step by step.
+- Prototype: Creates new objects by cloning existing ones. This is handy when object creation is costly, and you want to duplicate existing instances instead.
+- Singleton: Ensures that a class has only one instance and provides a global point of access to it. This is commonly used for managing shared resources like configuration settings or database connections.
